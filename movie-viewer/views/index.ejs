@@ -1,0 +1,16 @@
+<div class="container">
+  <div class="row row-cols-1 row-cols-md-4 g-4">
+    <% films.forEach(film => { %>
+    <div class="col">
+      <div class="card h-100">
+        <img src="<%= film.miniature %>" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title"><%= film.titre %></h5>
+          <p class="card-text"><%= new Date(film.datepublication).toLocaleDateString() %></p>
+          <a href="/detail/<%= film.codefilm %>" class="btn btn-primary">Voir détail</a>
+        </div>
+      </div>
+    </div>
+    <% }) %>
+  </div>
+</div>
